@@ -1,0 +1,10 @@
+xcuserdata/
+*.xcuserstate
+build/
+DerivedData/
+.DS_Store
+.env
+.dev.vars
+.claude/
+*.key
+*.pem

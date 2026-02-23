@@ -1,0 +1,20 @@
+CALCULATOR BY MECKMAN - SECURITY UPDATE PLAN
+===============================================
+Date: 2026-02-22
+Overall Risk: LOW
+
+No secrets, no network calls, no data persistence. Pure UI calculator app.
+
+MEDIUM
+------
+[ ] 1. Create a .gitignore file (risk of accidentally committing secrets or xcuserdata to public GitHub repo)
+
+LOW
+---
+[ ] 2. Remove xcuserdata/ from git tracking and add to .gitignore (leaks local username/paths)
+[ ] 3. Optionally move DEVELOPMENT_TEAM (8Q6VQG9FA9) to a gitignored .xcconfig file
+
+INFO
+----
+[ ] 4. Project is on iCloud Drive — any future secrets would sync to cloud
+[ ] 5. Username exposure in xcuserdata (resolved by fixing #1 and #2)
